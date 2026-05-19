@@ -1,0 +1,37 @@
+[app]
+blender_executable = "tools\\blender\\blender.exe"
+report_path = ""
+segmentation_backend = "grounded_sam_hf"
+ai_device = "cuda"
+ai_labels = ["chair", "office chair", "monitor", "desk", "laptop", "computer", "keyboard"]
+ai_cache_dir = ".ai-cache"
+ai_grounding_model_id = "IDEA-Research/grounding-dino-base"
+ai_sam_model_id = "facebook/sam-vit-base"
+ai_detection_threshold = 0.2
+ai_text_threshold = 0.2
+ai_mask_threshold = 0.5
+ai_render_views = 24
+ai_export_residual = true
+
+[segmentation]
+angle_threshold = 15.0
+color_threshold = 0.25
+geometry_weight = 0.65
+color_weight = 0.35
+combined_threshold = 0.55
+min_segment_faces = 300
+coarse_target_segments = 6
+coarse_cluster_count = 8
+coarse_min_region_faces = 300
+coarse_trigger_ratio = 0.82
+proxy_smoothing_iterations = 10
+proxy_smoothing_lambda = 0.18
+plane_normal_threshold = 0.94
+plane_min_area_ratio = 0.001
+plane_height_ratio = 0.02
+plane_interior_ratio = 0.12
+object_contact_ratio_max = 0.18
+object_min_faces = 250
+max_object_segments_per_plane = 5
+projection_cell_ratio = 0.035
+candidate_keep_threshold = 0.42

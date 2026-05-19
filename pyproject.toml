@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bakalaurinis-app"
+version = "0.1.0"
+description = "3D model segmentation app for bachelor thesis research."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.12",
+  "trimesh[easy]>=4.4.0",
+  "networkx>=3.2",
+  "Pillow>=10.0",
+  "imageio>=2.34",
+  "imageio-ffmpeg>=0.5",
+]
+
+[project.scripts]
+bakalaurinis-app = "bakalaurinis_app.cli:main"
+bakalaurinis-app-gui = "bakalaurinis_app.gui:launch_gui"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

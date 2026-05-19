@@ -1,0 +1,24 @@
+[app]
+blender_executable = "D:\\3D\\Blender Foundation\\Blender 3.6\\blender.exe"
+report_path = ""
+
+[segmentation]
+angle_threshold = 15.0
+color_threshold = 0.25
+geometry_weight = 0.65
+color_weight = 0.35
+combined_threshold = 0.55
+min_segment_faces = 300
+coarse_target_segments = 6
+coarse_cluster_count = 8
+coarse_min_region_faces = 300
+coarse_trigger_ratio = 0.82
+proxy_smoothing_iterations = 10
+proxy_smoothing_lambda = 0.18
+plane_normal_threshold = 0.94
+plane_min_area_ratio = 0.001
+plane_height_ratio = 0.02
+plane_interior_ratio = 0.12
+object_contact_ratio_max = 0.18
+object_min_faces = 250
+max_object_segments_per_plane = 5

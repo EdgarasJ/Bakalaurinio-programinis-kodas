@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.12
+trimesh[easy]>=4.4.0
+networkx>=3.2
+Pillow>=10.0
+imageio>=2.34
+imageio-ffmpeg>=0.5
+pyinstaller>=6.0

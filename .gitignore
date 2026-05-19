@@ -1,0 +1,31 @@
+# Python caches and build metadata
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local portable runtime and bundled binaries
+.portable-runtime/
+tools/
+
+# IDE/local state
+.vscode/
+
+# AI/model caches and generated diagnostics
+.ai-cache/
+.ai-debug/
+_debug*/
+
+# Generated segmentation outputs and reports
+reports/
+prepared_media/
+*.fbx
+*.glb
+*.gltf
+*_report.json
+*_output*.json
+*_output*/
+
+# Local packaging output
+build/
+dist/
